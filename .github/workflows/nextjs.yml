@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>A&F – Il nostro amore</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: #ffffffcc;
+            backdrop-filter: blur(6px);
+            padding: 40px;
+            border-radius: 18px;
+            max-width: 850px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            color: #b30059;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 20px;
+            color: #333;
+        }
+
+        .gallery {
+            margin-top: 25px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+        }
+
+        ul li {
+            background: #ffe6f2;
+            padding: 10px 15px;
+            margin: 8px 0;
+            border-radius: 10px;
+            font-weight: bold;
+            color: #b30059;
+            font-size: 18px;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            background: #b30059;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #ff4d94;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Ciao More, se mi ami continua a leggere 💕</h1>
+        <p>Questo è il simbolo del nostro amore, nato il <strong>20.10.2019</strong>.</p>
+
+        <ul>
+            <li>SE AMI ANGELO TANTO</li>
+            <li>CLICCA SOTTO</li>
+            <li>A&F PER SEMPRE</li>
+        </ul>
+
+        <a href="https://www.youtube.com/watch?v=E37DQu41jqg" target="_blank">Guarda il nostro video 💞</a>
+
+        <div class="gallery">
+            <img src="https://www.millefogli.com/wp-content/uploads/2020/05/il-bacio-973x1024.jpg" alt="Bacio romantico">
+            <img src="https://i.pinimg.com/736x/0d/6d/0c/0d6d0c8b1f4f7a0e3b2a3d6e0f8c9c7e.jpg" alt="Cuore artistico">
+            <img src="https://i.pinimg.com/736x/1a/8e/8d/1a8e8d8e3d4f6b7c9e2a1f3d7e8c9b7a.jpg" alt="Coppia innamorata">
+            <img src="https://i.pinimg.com/736x/8a/3d/4e/8a3d4e9f7b6c8d1e2f3a4b5c6d7e8f9a.jpg" alt="Amore infinito">
+        </div>
+    </div>
+</body>
+</html>
